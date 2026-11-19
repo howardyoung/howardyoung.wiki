@@ -35,3 +35,7 @@ Technical articles, industry articles and patents by Howard Young, newest first.
 | 2012-02-16 | **[Apparatus and methods for managing expanded capacity of virtual volumes in a storage system](https://patents.google.com/patent/US20120042114A1/en)**<br>Methods and apparatus for expanded capacity virtual volumes in a virtualized storage system. | US20120042114A1 |
 | 2012-02-16 | **[Apparatus and methods for real-time routing of received commands in a split-path architecture storage controller](https://patents.google.com/patent/US20120042101A1/en)**<br>Apparatus and methods for real-time routing of received frames in a split-path architecture storage controller. | US20120042101A1 |
 | 2011-10-20 | **[Methods and apparatus for managing asynchronous dependent I/O for a virtual fibre channel target](https://patents.google.com/patent/US20110258480A1/en)**<br>Methods and apparatus for managing exchange IDs for multiple asynchronous dependent I/O operations generated for virtual Fibre Channel (FC) target volumes. | US20110258480A1 |
+
+## Gists
+
+Code notes and how-tos are on GitHub Gist: [gist.github.com/howardyoung](https://gist.github.com/howardyoung)
